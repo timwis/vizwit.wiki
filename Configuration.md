@@ -1,7 +1,7 @@
 | Property | Example | Description |
 |----|---|---|
-| title | Owner | Title of the panel |
-| description | | Description of the panel |
+| title | Owner | Title of the card |
+| description | | Description of the card |
 | chartType | bar | Type of chart |
 | domain | data.phila.gov | Domain for the data provider |
 | dataset | 2pfz-fnns | Dataset ID for the data provider |
