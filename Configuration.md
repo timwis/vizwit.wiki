@@ -11,3 +11,9 @@
 | boundariesLabel | | |
 | boundariesId | | |
 | padded | | |
+| order | | |
+| limit | | |
+| baseFilters | | |
+| valueFormat | | |
+| labelFormat | | |
+| link.url | | |
