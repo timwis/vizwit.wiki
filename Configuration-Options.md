@@ -90,7 +90,7 @@ ex. `5`
 
 ### baseFilters
 Optional. JSON array of base filters to always use on the data query. For example, if you wanted a visualization of parking tickets issued by police, you could set a base filter limiting the tickets data to those issued by police:
-```
+```json
 [
   {
     "field": "issuing_agency",
