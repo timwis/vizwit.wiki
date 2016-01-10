@@ -101,3 +101,12 @@ Optional. JSON array of base filters to always use on the data query. For exampl
   }
 ]
 ```
+
+## Table Display Options
+These only work with `table` `chartType`s.
+
+### columnsToHide
+Optional. Hide columns in the data table by specifying their id (Socrata API field name) in an array named `columnsToHide`
+
+ex: `"columnsToHide":["id","x_coordinate","y_coordinate"]`
+
