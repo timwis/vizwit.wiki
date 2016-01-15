@@ -23,7 +23,7 @@ ex. `Includes all public safety agencies`
 Currently, only Socrata data sources work with VizWit. Additional data sources could be added by extending the `BaseProvider` class.
 
 ### provider
-The data provider from the list in [providers.js](src/scripts/providers.js). Defaults to `socrata`
+The data provider from the hash in [providers.js](https://github.com/timwis/vizwit/blob/master/src/scripts/providers.js). Defaults to `socrata`
 
 ### domain
 Required. The domain/hostname of the data provider.
