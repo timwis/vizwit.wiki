@@ -20,7 +20,10 @@ Optional. The description of the chart.
 ex. `Includes all public safety agencies`
 
 ## Data Source
-Currently, only Socrata data sources work with VizWit. Theoretically, additional data sources could be added.
+Currently, only Socrata data sources work with VizWit. Additional data sources could be added by extending the `BaseProvider` class.
+
+### provider
+The data provider from the list in [providers.js](src/scripts/providers.js). Defaults to `socrata`
 
 ### domain
 Required. The domain/hostname of the data provider.
