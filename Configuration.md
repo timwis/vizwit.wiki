@@ -92,7 +92,7 @@ Optional. The number of results in the data query.
 ex. `5`
 
 ### baseFilters
-Optional. JSON array of base filters to always use on the data query. For example, if you wanted a visualization of parking tickets issued by police, you could set a base filter limiting the tickets data to those issued by police:
+Optional. JSON array of base filters to always use on the data query. For example, if you wanted a visualization of parking tickets issued by police, you could set a base filter limiting the tickets data to those issued by police. [More info](Base Filters)
 ```json
 [
   {
