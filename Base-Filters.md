@@ -37,3 +37,25 @@ Examples:
   }
 ]
 ```
+```json
+[
+  {
+    "field": "issue_date_and_time",
+    "expression": {
+      "type": "and",
+      "value": [
+        {
+          "type": ">=",
+          "value": "2013-09-01T04:00:00.000",
+          "label": "9/1/2013"
+        },
+        {
+          "type": "<=",
+          "value": "2014-04-01T03:59:59.999",
+          "label": "3/31/2014"
+        }
+      ]
+    }
+  }
+]
+```
