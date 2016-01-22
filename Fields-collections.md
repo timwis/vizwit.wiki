@@ -1,7 +1,6 @@
 Fields collections are basic [Backbone Collections](http://backbonejs.org/#Collection) that contain information about each field/column in a dataset. They exist primarily to store readable field _titles_ (ie. `Violation Type` instead of `violation_type`), which are used (a) in the table view for column headers and (b) beneath each card when listing its current filters
 
-![screenshot of use in table view](http://i.imgur.com/XWdmaEn.png)
-![screenshot of use in card filters](http://i.imgur.com/wzxNr1a.png)
+![screenshot of use in table view](http://i.imgur.com/XWdmaEn.png) ![screenshot of use in card filters](http://i.imgur.com/wzxNr1a.png)
 
 When [[adding a provider]], you can create a fields collection for it to implement a provider-specific way to fetch and parse field information.
 
