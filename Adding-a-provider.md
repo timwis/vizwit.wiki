@@ -1,6 +1,6 @@
 ## Provider requirements
 * `initialize` should call its `BaseProvider`'s method via `BaseProvider.prototype.initialize.apply(this, arguments)`
-* To use a custom [[fields collection]], create a class that extends `basefields.js` and set the `fieldsCollection` property to it in the provider
+* To use a custom [fields collection](fields collections), create a class that extends `basefields.js` and set the `fieldsCollection` property to it in the provider
 * `url` should handle URL construction based on the state of the collection (current filters, sorting, etc.)
 * `exportUrl` should return the downloadable (CSV) version of the `url`
 * `getRecordCount` should return a ~~deferred~~promise that passes the total number of records that exist when resolved
