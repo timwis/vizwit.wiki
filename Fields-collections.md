@@ -18,6 +18,8 @@ The fields/items in the collection should have the following attributes:
 - `defaultContent` with a default value or an empty string (`''`)
 - Optional: `description` pointing to a description of the field
 
+Beyond that, you can implement any other functionality [Backbone Collections](http://backbonejs.org/#Collection) provide.
+
 Note: The above API is a direct implementation of [datatables columns](http://datatables.net/reference/option/columns), and should probably be abstracted. If you're interested in helping with this, post an issue about it!
 
 ## Examples
