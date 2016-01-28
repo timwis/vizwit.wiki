@@ -11,5 +11,5 @@
 Beyond that, you can use any other configuration options of [Backbone Collections](http://backbonejs.org/#Collection) such as `parse`.
 
 ## Installation
-1. Add your provider to [`providers.js`](https://github.com/timwis/vizwit/blob/master/src/scripts/providers.js)
+1. Add your provider to [`providers.js`](https://github.com/timwis/vizwit/blob/master/src/scripts/config/providers.js)
 2. Specify its use using the `provider` option in a card's config object
