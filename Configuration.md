@@ -57,7 +57,7 @@ When you interact with a chart in VizWit, it filters the other charts based on t
 ## Choropleth Options
 The following options are only used in choropleth chart types.
 
-### boundariesURL
+### boundaries
 URL to the GeoJSON file containing the map boundaries
 ex. `https://data.phila.gov/resource/w4gp-aa3d.geojson`
 
