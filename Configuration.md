@@ -13,31 +13,41 @@ Most configuration options are used by all chart types. Some are only used by on
 
 ### title
 Required. The title of the chart
+
 ex. `Type of Violation`
 
 ### description
 Optional. The description of the chart.
+
 ex. `Includes all public safety agencies`
 
 ## Data Source
-Currently, only Socrata data sources work with VizWit. Additional data sources could be added by extending the `BaseProvider` class.
+Currently, **Socrata** and **Carto** data sources work with VizWit. Additional data sources could be added by [[adding a provider]].
 
 ### provider
-The data provider from the hash in [providers.js](https://github.com/timwis/vizwit/blob/master/src/scripts/config/providers.js). Defaults to `socrata`
+The data provider from the hash in [providers.js](https://github.com/timwis/vizwit/blob/master/src/scripts/config/providers.js). Defaults to `socrata` for backwards compatibility.
+
+ex. `socrata` or `carto`
 
 ### domain
 Required. The domain/hostname of the data provider.
-ex. `data.phila.gov`
+
+ex. `data.phila.gov` or `phl.carto.com`
 
 ### dataset
 Required. The 4x4 dataset ID.
-ex. `a8cx-la3p`
+
+ex. `a8cx-la3p` or `crime_incidents`
 
 ## Aggregation Options
 In most cases, aggregation can be achieved using only `groupBy`, but some cases require more advanced options.
+
 ### groupBy
-Field to group by / pivot on. For date/time fields, it is recommended to use a [variation](https://dev.socrata.com/docs/functions/#,) of `date_trunc_ym(field_name)`.
+Field to group by / pivot on.
+
 ex. `violation_type`
+
+Note: For date/time fields, grouping on a full timestamp wouldn't have much of an effect, so it's recommended to group by the month of the timestamp. In Socrata, you can do this via `date_trunc_ym(field_name)`. In Carto, you can do this via `date_trunc('month', field_name)`. If you do this, don't forget to set `triggerField` to the name of the field, without the function, so that it cross filters the other cards correctly.
 
 ### aggregateFunction
 Optional. Defaults to `count`.
@@ -47,6 +57,7 @@ Optional. Defaults to `*`.
 
 ### valueField
 Optional. Allows complete override of what is selected as the value, which is normally done through aggregation.
+
 ex. `sum(votes) / sum(total) * 100`
 
 ### triggerField
@@ -63,21 +74,25 @@ ex. `https://data.phila.gov/resource/w4gp-aa3d.geojson`
 
 ### boundariesLabel
 The property from each GeoJSON feature to be used as the polygon's label in the popup
+
 ex. `zip_code`
 
 ### boundariesId
 The property from each GeoJSON feature that represents the ID of the polygon. Used to join against the dataset using its `groupBy` value.
-ex. `_feature_id`
+
+ex. `_feature_id` or `district_number`
 
 ## Callout Options
 The following options are only used in callout chart types
 
 ### valueFormat
 [Numbro](http://numbrojs.com/format.html) format string used on values
+
 ex. `0,0`
 
 ### labelFormat
 [Moment](http://momentjs.com/docs/#/displaying/) format string used on labels
+
 ex. `YYYY`
 
 ## Overrides
@@ -85,10 +100,12 @@ The following options can be used on any chart type
 
 ### orderBy
 Optional. Order of the data query. You probably want to use `label` or `value` but don't have to.
+
 ex. `label desc`
 
 ### limit
 Optional. The number of results in the data query.
+
 ex. `5`
 
 ### baseFilters
