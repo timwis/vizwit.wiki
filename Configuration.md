@@ -106,7 +106,7 @@ ex. `YYYY`
 ## Overrides
 The following options can be used on any chart type
 
-### orderBy
+### order
 Optional. Order of the data query. You probably want to use `label` or `value` but don't have to.
 
 ex. `label desc`
